@@ -12,7 +12,7 @@ Left to right: a 268 px sidebar, then the work area (a 46 px tab row, a 26 px st
 
 - **Top row, 46 px.** On macOS, the window buttons sit at the left, **HERDR** sits centered in Archivo Expanded at 15 px, and the fold button is at the right. In full screen or on other systems, a search field takes the row.
 - **The plate, 236 × 72 px**, between four 12 px corner ticks. The ground is 12 equal columns of 18 thin plates, each 16 px wide with 4 px between columns. A body with two eyes lies under them and bends the lines.
-- **SPACES**, a label in Archivo Expanded with a + button. Each space is a row with a hairline under it: a color mark, the name, the git branch and its shortcut (⌃1, ⌃2…). The active name is bold in the working color, with no fill behind it.
+- **SPACES**, a label in Archivo Expanded with a + button. Each space is a row with a hairline under it: a color mark (violet, cobalt, cyan, amber, rose or ink, never mint, because mint means "needs you"), the name, the git branch and its shortcut (⌃1, ⌃2…). The active name is bold in the working color, with no fill behind it.
 - **AGENTS**, with a count and a sort button. Sorted by status, the agents group under NEEDS YOU, DONE, WORKING and IDLE, each in its status color (idle folds away). An agent that needs you gets a solid row.
 - **Foot, 32 px**, behind a hairline: the machine picker on the left, and sound, theme and settings buttons on the right.
 

@@ -63,14 +63,17 @@ async function both(a, b) {
 
 // The saved color names stay ansi tokens, so spaces keep their pick; ONI draws each one from its own set.
 export const PALETTE = [
-  ["ansi6", "Orange"], ["ansi3", "Yellow"], ["ansi2", "Green"],
-  ["ansi4", "Blue"], ["ansi5", "Gray"], ["ansi1", "Ink"],
+  ["ansi6", "Violet"], ["ansi4", "Cobalt"], ["ansi2", "Cyan"],
+  ["ansi3", "Amber"], ["ansi5", "Rose"], ["ansi1", "Ink"],
 ];
-const TE_FILL = t => ({ ansi6: t.accent, ansi3: "#f2b300", ansi4: "#2c5cff", ansi5: t.idle, ansi2: t.working, ansi1: t.foreground });
+// Fixed colors, because the theme's accent and working colors are one blue. Mint is left out: it means "needs you".
+const DARK = { ansi4: "#3f4dff", ansi6: "#a884ff", ansi2: "#28b3d1", ansi3: "#e9bd45", ansi5: "#ff7d95" };
+const LIGHT = { ansi4: "#1f2be0", ansi6: "#8a4fe8", ansi2: "#07899f", ansi3: "#a87a00", ansi5: "#cf3560" };
+const FILL = t => ({ ...(luminance(t.canvas) > 0.18 ? LIGHT : DARK), ansi1: t.foreground });
 export const DEFAULT_COLOR = PALETTE[0][0];
-// A colored square with the space's first letter, or its leading emoji. Theme colors can be
-// too pale under a letter, so color names map to one strong color per hue, light and dark alike.
-const STRONG = { ansi6: "#1b8a7e", ansi3: "#c8653a", ansi4: "#3f74d9", ansi5: "#7461e0", ansi2: "#2f8f55", ansi1: "#c24f84" };
+// A colored square with the space's first letter, or its leading emoji. The dark set is too pale
+// under a white letter, so letters always sit on the light set.
+const STRONG = { ...LIGHT, ansi1: "#3a3f4c" };
 const lettersOn = () => layoutOptions().space_marks === "letter";
 // The color a space shows: the swatches in its menu use the same one.
 export const markFill = (t, color) => lettersOn() && STRONG[color ?? DEFAULT_COLOR] || colorFill(t, color);
@@ -86,7 +89,7 @@ const letterMark = (name, fill, size, text) => h_flex().size(size).flex_none().b
   .child(EMOJI.exec(name)?.[0] ?? ([...name][0]?.toUpperCase() ?? "?"));
 
 const colorFill = (t, color) => typeof color === "string" && /^#[0-9a-f]{6}$/i.test(color)
-  ? color : TE_FILL(t)[color ?? DEFAULT_COLOR] ?? t[color] ?? TE_FILL(t)[DEFAULT_COLOR];
+  ? color : FILL(t)[color ?? DEFAULT_COLOR] ?? t[color] ?? FILL(t)[DEFAULT_COLOR];
 
 // Keep the whole leading emoji in the avatar (same rule in spaces and picker).
 // Newer pictographs such as 🖥 may be drawn as emoji without VS16. A trailing
