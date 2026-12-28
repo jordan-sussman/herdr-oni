@@ -1,6 +1,6 @@
 # ONI
 
-<b>Give your agents a watcher.</b><br>ONI is a redesign of [Herdr](https://herdr.dev), inspired by the menus and codex of Bungie's *Marathon*.
+<b>Give your agents a watcher.</b><br>ONI is a redesign of [Herdr](https://herdr.dev), inspired by the art direction of *Marathon*.
 
 ![ONI](preview.png)
 

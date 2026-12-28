@@ -1,6 +1,6 @@
 # ONI
 
-A redesign of Herdr inspired by the menus and codex of Bungie's *Marathon*, with blue ink on cold gray, wide capitals, ruled records, and a plate of scan lines with a body inside that shows what your agents are doing. It introduces a new look, animations, optional sound effects, and themes, with a file explorer, search, git, and a code editor built in.
+A redesign of Herdr inspired by the art direction of *Marathon*, with blue ink on cold gray, wide capitals, ruled records, and a plate of scan lines with a body inside that shows what your agents are doing. It introduces a new look, animations, optional sound effects, and themes, with a file explorer, search, git, and a code editor built in.
 
 ![ONI](preview.png)
 
