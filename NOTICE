@@ -1,0 +1,20 @@
+ONI
+Copyright 2026 jordan-sussman
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The mods oni-changes, oni-files, oni-help, oni-pane, oni-side and oni-tabs are
+changed copies of Herdr's built-in mods changes, files, help, sheet-pane,
+sheet-side and sheet-tabs (version 0.1.19), which Herdr ships under the
+Apache License, Version 2.0. They were changed for this layout.
+Herdr: https://herdr.dev
+
+mods/oni-side/fonts holds fixed cuts of two fonts under the SIL Open Font
+License 1.1: Archivo (Copyright 2020 The Archivo Project Authors, see
+Archivo-OFL.txt) and Geist Mono (Copyright 2024 The Geist Project Authors, see
+GeistMono-OFL.txt). ONI Plate and ONI Mark in the same folder were made for this
+layout.
+
+The look is inspired by the 2026 game Marathon. ONI is a fan project and is not
+affiliated with or endorsed by Bungie. It contains no art, text or sound from
+the game.

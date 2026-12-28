@@ -1,0 +1,15 @@
+{
+  "layout:oni": {
+    "cmd-/": "mod.open:oni-help",
+    "cmd-shift-/": "mod.open:oni-help",
+    "ctrl-1": "oni-side.space1",
+    "ctrl-2": "oni-side.space2",
+    "ctrl-3": "oni-side.space3",
+    "ctrl-4": "oni-side.space4",
+    "ctrl-5": "oni-side.space5",
+    "ctrl-6": "oni-side.space6",
+    "ctrl-7": "oni-side.space7",
+    "ctrl-8": "oni-side.space8",
+    "ctrl-9": "oni-side.space9"
+  }
+}
